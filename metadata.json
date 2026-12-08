@@ -1,0 +1,6 @@
+{
+  "name": "Crown Chess",
+  "description": "Royal chess board game with Bot AI matches, custom board & piece skins, leaderboard, and movable owner admin event controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
